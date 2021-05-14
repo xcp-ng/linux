@@ -3526,7 +3526,8 @@ static inline int __dev_xmit_skb(struct sk_buff *skb, struct Qdisc *q,
 			rc = NET_XMIT_DROP;
 		} else {
 			rc = q->enqueue(skb, q, &to_free) & NET_XMIT_MASK;
-			qdisc_run(q);
+			if (likely(!netif_xmit_frozen_or_stopped(txq)))
+				qdisc_run(q);
 		}
 
 		if (unlikely(to_free))
