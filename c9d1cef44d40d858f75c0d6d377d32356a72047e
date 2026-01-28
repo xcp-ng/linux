@@ -1,0 +1,2 @@
+Quentin: dropped from the patch-queue because it was reverted a few commits
+later in 4a7a3c4c273d ("Revert "gfs2: Replace gl_revokes with a GLF flag"")
