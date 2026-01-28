@@ -1,2 +1,3 @@
-Quentin: not required since the original commit was removed from the
+Quentin: not required since the original commit c9d1cef44d40
+gfs2: ("Replace gl_revokes with a GLF flag") was removed from the
 patch-queue
