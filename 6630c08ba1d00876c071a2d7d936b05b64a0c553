@@ -1,0 +1,2 @@
+Quentin: Upstream idependently discovered and fixed this issue in
+694ec54b7826 ("scsi: libfc: Handling of extra kref")
