@@ -1,1 +1,3 @@
-Quentin: this was a cosmetic commit pulled in as dependency for XSA-527 but XenServer chose to simply resolve the conflict instead.  Dropped since 8.0.51 sync
+Quentin: this was a cosmetic commit pulled in as dependency for XSA-527 but
+XenServer chose to simply resolve the conflict instead.  Dropped since
+8.0.51 sync
