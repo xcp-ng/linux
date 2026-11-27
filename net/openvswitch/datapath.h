@@ -113,7 +113,9 @@ struct datapath {
 	/* Switch meters. */
 	struct hlist_head *meters;
 
+#ifndef __GENKSYMS__
 	struct dp_nlsk_pids __rcu *upcall_portids;
+#endif
 };
 
 /**
