@@ -238,6 +238,7 @@ struct backend_info {
 	unsigned		major;
 	unsigned		minor;
 	char			*mode;
+	bool			device_ref;
 };
 
 /* Number of requests that we can fit in a ring */
